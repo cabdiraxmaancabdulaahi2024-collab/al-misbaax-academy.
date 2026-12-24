@@ -1,0 +1,9 @@
+{
+  "name": "AL-MISBAAX ACADEMY",
+  "short_name": "AL-MISBAAX",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f3f6fb",
+  "theme_color": "#123b70",
+  "description": "School Management System"
+}
